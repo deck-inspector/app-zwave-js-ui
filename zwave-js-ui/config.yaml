@@ -1,6 +1,7 @@
 ---
 name: Z-Wave JS UI Garden Garage
-version: 7.3.0
+version: 7.4.0
+image: ghcr.io/hassio-addons/zwave-js-ui/{arch}
 slug: zwavejs2mqtt_garden 
 description: Fully configurable Z-Wave JS gateway and control panel
 url: https://github.com/hassio-addons/app-zwave-js-ui
